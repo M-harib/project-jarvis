@@ -1,0 +1,5 @@
+# Auto-HTTPS reverse proxy for the Jarvis Control Room.
+# Replace the domain below, then: sudo caddy run --config ./Caddyfile
+jarvis.example.com {
+    reverse_proxy 127.0.0.1:8080
+}
